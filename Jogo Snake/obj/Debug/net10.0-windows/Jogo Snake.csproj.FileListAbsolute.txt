@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\bin\Debug\net10.0-windows\Jogo Snake.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\bin\Debug\net10.0-windows\Jogo Snake.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\bin\Debug\net10.0-windows\Jogo Snake.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\bin\Debug\net10.0-windows\Jogo Snake.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\bin\Debug\net10.0-windows\Jogo Snake.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\refint\Jogo Snake.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\Jogo Snake.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo Snake\obj\Debug\net10.0-windows\ref\Jogo Snake.dll
